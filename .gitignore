@@ -1,0 +1,100 @@
+# ==============================================================================
+#                  CHIT-TRACKER OFFICIAL SECURE .GITIGNORE
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. SECURITY & CREDENTIALS (CRITICAL EXCLUSIONS)
+# ------------------------------------------------------------------------------
+# API Keys, secrets, passwords, tokens, and personal credentials must NEVER be pushed
+*.env
+*.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.cer
+*.der
+local.properties
+key.properties
+secret.properties
+
+# Firebase configurations containing project-specific keys
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+
+# ------------------------------------------------------------------------------
+# 2. FLUTTER / DART / PUB
+# ------------------------------------------------------------------------------
+# Output directories
+/build/
+/dist/
+/coverage/
+
+# Dart tool and package manager cache
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+pubspec.lock.bak
+
+# Symbols and source maps
+app.*.symbols
+app.*.map.json
+
+# iOS / macOS build ephemeral files
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/GeneratedPluginRegistrant.h
+/ios/Flutter/GeneratedPluginRegistrant.m
+/ios/Flutter/GeneratedPluginRegistrant.swift
+/ios/Flutter/ephemeral/
+/ios/Pods/
+/ios/.symlinks/
+/macos/Flutter/ephemeral/
+
+# Linux / Windows / Web ephemeral files
+/linux/flutter/ephemeral/
+/windows/flutter/ephemeral/
+/web/flutter_bootstrap.js
+
+# ------------------------------------------------------------------------------
+# 3. IDEs & EDITORS (PERSONAL CONFIGURATIONS)
+# ------------------------------------------------------------------------------
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Text editors & macOS system files
+.DS_Store
+.history
+.svn/
+*.swp
+*~
+Thumbs.db
+
+# ------------------------------------------------------------------------------
+# 4. TEMPORARY & CACHE FILES
+# ------------------------------------------------------------------------------
+*.log
+*.tmp
+*.cache
+*.bak
+*.temp
+/android/.gradle/
+/android/app/debug
+/android/app/profile
+/android/app/release
